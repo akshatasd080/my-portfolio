@@ -21,6 +21,13 @@ export const stats = [
   { value: "20+", label: "Tools & skills" },
 ];
 
+export const highlights = [
+  { title: "Flutter", subtitle: "Mobile Development" },
+  { title: "Clean Code", subtitle: "Scalable & Maintainable" },
+  { title: "Team Player", subtitle: "Collaborative Mindset" },
+  { title: "Problem Solver", subtitle: "Builds Real Solutions" },
+];
+
 export const nav = [
   { href: "#about", label: "About", index: "01" },
   { href: "#work", label: "Work", index: "02" },

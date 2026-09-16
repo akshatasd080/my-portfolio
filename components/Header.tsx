@@ -15,10 +15,13 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-        <a href="#top" className="font-serif text-xl tracking-tight text-ink">
-          AS
+    <header className="relative z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+      <div className="nav-pill mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full border border-white/70 bg-elev/90 px-3 py-2 backdrop-blur-xl sm:px-4">
+        <a href="#top" className="flex items-center gap-2.5 pl-1">
+          <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#2a221c] font-serif text-sm text-[#f8f3ec]">
+            AS
+          </span>
+          <span className="hidden font-medium sm:block">Akshat Saxena</span>
         </a>
 
         <nav className="hidden items-center gap-5 lg:flex">
@@ -26,21 +29,24 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted transition hover:text-ink"
+              className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink/80 transition hover:text-accent"
             >
-              <span className="mr-2 text-copper">{item.index}</span>
+              <span className="mr-1.5 text-accent">{item.index}</span>
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2">
           <ThemeToggle />
           <a
             href={profile.resume}
             download
-            className="hidden rounded-full bg-ink px-4 py-2 text-xs font-medium tracking-wide text-bg transition hover:bg-accent sm:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-accent px-4 py-2.5 text-xs font-semibold text-white shadow-[0_8px_20px_rgba(196,90,50,0.28)] transition hover:brightness-110 sm:inline-flex"
           >
+            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2">
+              <path d="M12 4v10M8 10l4 4 4-4M6 18h12" />
+            </svg>
             Download CV
           </a>
           <button
@@ -50,7 +56,6 @@ export function Header() {
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
-            <span className="sr-only">Menu</span>
             <span className="flex flex-col gap-1.5">
               <span className={`block h-px w-4 bg-ink transition ${open ? "translate-y-[4px] rotate-45" : ""}`} />
               <span className={`block h-px w-4 bg-ink transition ${open ? "-translate-y-[4px] -rotate-45" : ""}`} />
@@ -60,8 +65,8 @@ export function Header() {
       </div>
 
       {open ? (
-        <div className="border-t border-line bg-bg px-5 py-6 lg:hidden">
-          <nav className="flex flex-col gap-4">
+        <div className="mx-auto mt-2 max-w-6xl rounded-[1.8rem] border border-line bg-elev px-5 py-6 shadow-lg lg:hidden">
+          <nav className="flex flex-col gap-3">
             {nav.map((item) => (
               <a
                 key={item.href}
@@ -69,14 +74,14 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="font-serif text-3xl"
               >
-                <span className="mr-3 font-mono text-sm text-copper">{item.index}</span>
+                <span className="mr-3 font-mono text-sm text-accent">{item.index}</span>
                 {item.label}
               </a>
             ))}
             <a
               href={profile.resume}
               download
-              className="mt-4 inline-flex w-fit rounded-full bg-ink px-5 py-3 text-sm text-bg"
+              className="mt-3 inline-flex w-fit rounded-full bg-accent px-5 py-3 text-sm text-white"
             >
               Download CV
             </a>
