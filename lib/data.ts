@@ -10,6 +10,7 @@ export const profile = {
   phoneHref: "tel:+919999664586",
   linkedin: "https://www.linkedin.com/in/akshat-saxena-454a8a250",
   resume: "/Akshat_cv.pdf",
+  photo: "/akshat.jpg",
   summary:
     "Flutter Developer with 1+ year of professional experience building scalable cross-platform mobile applications. I design enterprise CRM and HRMS systems, implement role-based access, integrate REST APIs, and ship production apps to the Google Play Store.",
 };
@@ -198,11 +199,6 @@ export const education = [
     credential: "Bachelor of Computer Applications (BCA)",
     period: "2022 — 2025",
   },
-  {
-    school: "C.S.H.P Public School",
-    credential: "CBSE — Class XII",
-    period: "2022",
-  },
 ];
 
 export const certifications = [
@@ -217,7 +213,8 @@ export const awards = [
   {
     title: "Star of the Month",
     org: "Immortal Technovation",
+    image: "/star-of-the-month.jpg",
     detail:
-      "Recognized for outstanding performance, consistent contribution, and delivery on production Flutter products.",
+      "Recognized for exceptional dedication and outstanding performance in single-handedly completing the IMT Green Energy app.",
   },
 ];

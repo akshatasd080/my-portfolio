@@ -34,7 +34,7 @@ export function Experience() {
           ))}
         </div>
 
-        <div className="mt-5 grid gap-4 md:grid-cols-2">
+        <div className={`mt-5 grid gap-4 ${education.length > 1 ? "md:grid-cols-2" : ""}`}>
           {education.map((item) => (
             <div
               key={item.school}

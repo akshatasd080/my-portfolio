@@ -1,13 +1,25 @@
+import Image from "next/image";
 import { capabilities, profile } from "@/lib/data";
 import { SectionKicker, SectionTitle } from "./Section";
 
 export function About() {
   return (
     <section id="about" className="section-pad">
-      <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[0.42fr_1fr]">
+      <div className="mx-auto grid max-w-6xl items-start gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[0.42fr_1fr]">
         <div>
           <SectionKicker>01 — About</SectionKicker>
           <SectionTitle>A builder of operational software.</SectionTitle>
+          <div className="relative mt-8 overflow-hidden rounded-[2rem] border border-line bg-elev shadow-[0_18px_40px_var(--shadow)]">
+            <Image
+              src={profile.photo}
+              alt={profile.name}
+              width={900}
+              height={1125}
+              className="block h-auto w-full"
+              sizes="(min-width: 1024px) 280px, 90vw"
+              priority
+            />
+          </div>
         </div>
         <div>
           <p className="max-w-2xl text-lg leading-8 text-muted">{profile.summary}</p>

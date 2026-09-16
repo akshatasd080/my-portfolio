@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { nav, profile } from "@/lib/data";
 import { ThemeToggle } from "./ThemeToggle";
@@ -18,8 +19,14 @@ export function Header() {
     <header className="relative z-50 px-3 pt-3 sm:px-5 sm:pt-4">
       <div className="nav-pill mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full border border-white/70 bg-elev/90 px-3 py-2 backdrop-blur-xl sm:px-4">
         <a href="#top" className="flex items-center gap-2.5 pl-1">
-          <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#2a221c] font-serif text-sm text-[#f8f3ec]">
-            AS
+          <span className="relative inline-flex h-10 w-10 overflow-hidden rounded-2xl bg-[#2a221c]">
+            <Image
+              src={profile.photo}
+              alt={profile.name}
+              width={80}
+              height={80}
+              className="h-full w-full object-cover object-[center_18%]"
+            />
           </span>
           <span className="hidden font-medium sm:block">Akshat Saxena</span>
         </a>

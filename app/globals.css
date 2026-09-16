@@ -89,6 +89,29 @@ body {
     inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 
+.project-card {
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 24px 50px rgba(90, 50, 30, 0.16);
+}
+
+.phone-float {
+  animation: floaty 4.5s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 .script {
   font-family: var(--font-script), cursive;
 }
@@ -113,7 +136,8 @@ body {
     scroll-behavior: auto;
   }
 
-  .reveal {
+  .reveal,
+  .phone-float {
     animation: none;
   }
 }

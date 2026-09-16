@@ -20,7 +20,7 @@ const highlightIcons = [
 
 export function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden">
+    <section id="top" className="relative overflow-x-clip">
       <div className="pointer-events-none absolute -left-16 bottom-0 h-48 w-48 rounded-full bg-[#c9d9b8]/50 blur-2xl" />
       <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-10 sm:px-8 sm:pt-12">
         <div className="grid items-center gap-8 lg:grid-cols-[1fr_1.05fr]">
