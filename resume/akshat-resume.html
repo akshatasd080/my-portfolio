@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshat Saxena — Resume</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 210mm;
+      height: 297mm;
+      background: #fffdf9;
+      color: #2a221c;
+      font-family: "Segoe UI", "Calibri", "Helvetica Neue", Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 13.5mm 14mm 12mm;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 11px;
+      border-bottom: 2.5px solid #c45a32;
+    }
+    h1 {
+      font-family: Georgia, "Palatino Linotype", Palatino, serif;
+      font-size: 34px;
+      font-weight: 400;
+      letter-spacing: -0.4px;
+      line-height: 1;
+    }
+    .role {
+      margin-top: 6px;
+      color: #c45a32;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .meta {
+      text-align: right;
+      font-size: 11px;
+      line-height: 1.6;
+      color: #5c4f45;
+    }
+    .meta a { color: #2a221c; text-decoration: none; }
+    section { margin-top: 13px; }
+    h2 {
+      font-size: 10.5px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #c45a32;
+      font-weight: 700;
+      margin-bottom: 7px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid #eadfd3;
+    }
+    .summary {
+      font-size: 11.5px;
+      line-height: 1.52;
+      color: #3c322c;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 5px 10px;
+      font-size: 11px;
+      line-height: 1.48;
+    }
+    .skills dt {
+      color: #6d5f54;
+      font-weight: 700;
+    }
+    .job {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0 12px;
+      margin-top: 9px;
+    }
+    .job:first-of-type { margin-top: 0; }
+    .job h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .job .company {
+      font-size: 11.5px;
+      color: #c45a32;
+      font-weight: 600;
+    }
+    .when, .place {
+      font-size: 11px;
+      color: #6d5f54;
+      text-align: right;
+    }
+    .when { font-weight: 600; color: #2a221c; }
+    ul {
+      margin-top: 5px;
+      padding-left: 14px;
+      font-size: 11px;
+      line-height: 1.45;
+      color: #3c322c;
+    }
+    li { margin-bottom: 2px; }
+    .projects {
+      display: grid;
+      gap: 7px;
+    }
+    .project h3 {
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .project .tags {
+      font-size: 10.5px;
+      color: #6d5f54;
+      font-weight: 500;
+    }
+    .badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #3f7d4e;
+      color: #fff;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      vertical-align: 1px;
+    }
+    .project p {
+      font-size: 11px;
+      line-height: 1.42;
+      color: #3c322c;
+      margin-top: 2px;
+    }
+    .split {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 16px;
+    }
+    .edu h3 { font-size: 12.5px; }
+    .edu p { font-size: 11px; color: #5c4f45; margin-top: 2px; }
+    .certs { font-size: 11px; line-height: 1.55; color: #3c322c; }
+    .award {
+      margin-top: 6px;
+      font-size: 11px;
+      line-height: 1.45;
+      color: #3c322c;
+    }
+    .award strong { color: #2a221c; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Akshat Saxena</h1>
+        <p class="role">Flutter Developer</p>
+      </div>
+      <div class="meta">
+        Ghaziabad, Uttar Pradesh<br />
+        <a href="tel:+919999664586">+91 9999664586</a> ·
+        <a href="mailto:akshatasd080@gmail.com">akshatasd080@gmail.com</a><br />
+        <a href="https://www.linkedin.com/in/akshat-saxena-454a8a250">linkedin.com/in/akshat-saxena-454a8a250</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        Flutter Developer with 1+ year of professional experience building scalable cross-platform mobile applications.
+        I design enterprise CRM and HRMS systems, implement role-based access, integrate REST APIs, and ship production apps to the Google Play Store.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Dart, JavaScript, HTML, CSS, SQL, React.js, Node.js</dd>
+        <dt>Mobile</dt>
+        <dd>Flutter, Android, Material Design, Responsive UI</dd>
+        <dt>Architecture</dt>
+        <dd>Provider, REST APIs, JSON parsing, Role-Based Access Control (RBAC)</dd>
+        <dt>Data</dt>
+        <dd>PostgreSQL, MySQL, Power BI, Chart.js</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitHub, Postman, VS Code, Figma</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div>
+          <h3>Flutter Developer</h3>
+          <p class="company">Immortal Technovation</p>
+        </div>
+        <div>
+          <p class="when">Nov 2025 — Present</p>
+          <p class="place">Ghaziabad</p>
+        </div>
+        <ul style="grid-column: 1 / -1;">
+          <li>Shipped production Solar CRM applications to the Google Play Store for live solar business operations.</li>
+          <li>Built department workflows covering Sales, Verification, Installation, and Administration across the project lifecycle.</li>
+          <li>Implemented RBAC and REST APIs for authentication, lead management, tracking, and live project status.</li>
+          <li>Improved the internal HRMS with new screens, API integrations, features, and production bug fixes.</li>
+          <li>Collaborated with backend, QA, and business teams to ship stable Android releases.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="company">4C PLUS</p>
+        </div>
+        <div>
+          <p class="when">Jul 2025 — Nov 2025</p>
+          <p class="place">Vaishali, Ghaziabad</p>
+        </div>
+        <ul style="grid-column: 1 / -1;">
+          <li>Built responsive dashboards with HTML, CSS, JavaScript, and Chart.js for client analytics products.</li>
+          <li>Created interactive visualizations for live business reporting and improved chart performance across screen sizes.</li>
+          <li>Worked with cross-functional teams from UI through testing and deployment.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>IMT Solar 360 <span class="tags">Flutter · Dart · REST API · PostgreSQL</span> <span class="badge">Play Store</span></h3>
+          <p>Mobile CRM for customers, quotations, orders, billing, and payments, with Green Energy and Bill Book modules for solar operations.</p>
+        </article>
+        <article class="project">
+          <h3>Solar CRM <span class="tags">Flutter · RBAC · REST API · PostgreSQL</span> <span class="badge">Play Store</span></h3>
+          <p>Enterprise CRM automating the solar lifecycle from lead to project close, including installation monitoring and live status updates.</p>
+        </article>
+        <article class="project">
+          <h3>HRMS Platform <span class="tags">Flutter · REST API · Workflows</span></h3>
+          <p>New modules and a cleaner interface on an existing HR system, with API work for employees, attendance, and operational workflows.</p>
+        </article>
+        <article class="project">
+          <h3>Chitragupt Peeth <span class="tags">Flutter · Auth · Responsive UI</span></h3>
+          <p>Devotee app with secure authentication, temple information, donations, Aarti schedules, and contact services.</p>
+        </article>
+        <article class="project">
+          <h3>Task Management <span class="tags">Flutter · RBAC · REST API</span></h3>
+          <p>Multi-tenant work tracker with company-specific auth and roles for Managers, Team Leads, and Executives.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split">
+      <div>
+        <h2>Education</h2>
+        <div class="edu">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>IMS Ghaziabad University Courses Campus · 2022 — 2025</p>
+          <p style="margin-top:6px;">CBSE Class XII · C.S.H.P Public School · 2022</p>
+        </div>
+        <h2 style="margin-top:10px;">Achievement</h2>
+        <p class="award">
+          <strong>Star of the Month</strong> — Immortal Technovation.<br />
+          Recognized for completing the IMT Green Energy app and shipping production Flutter work used by the business.
+        </p>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li>Machine Learning with Python — Coursera</li>
+          <li>Data Science (AI / ML) Academy — IIT Kanpur</li>
+          <li>Data Analysis with Python — Coursera</li>
+          <li>Software Engineer Trainee — 4C PLUS</li>
+          <li>Full Stack Developer Trainee — Immortal Technovation</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

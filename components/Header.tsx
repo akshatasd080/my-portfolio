@@ -16,7 +16,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="relative z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+    <header className="sticky top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
       <div className="nav-pill mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full border border-white/70 bg-elev/90 px-3 py-2 backdrop-blur-xl sm:px-4">
         <a href="#top" className="flex items-center gap-2.5 pl-1">
           <span className="relative inline-flex h-10 w-10 overflow-hidden rounded-2xl bg-[#2a221c]">
@@ -26,12 +26,13 @@ export function Header() {
               width={80}
               height={80}
               className="h-full w-full object-cover object-[center_18%]"
+              priority
             />
           </span>
           <span className="hidden font-medium sm:block">Akshat Saxena</span>
         </a>
 
-        <nav className="hidden items-center gap-5 lg:flex">
+        <nav className="hidden items-center gap-4 xl:flex">
           {nav.map((item) => (
             <a
               key={item.href}
@@ -58,7 +59,7 @@ export function Header() {
           </a>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line xl:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
@@ -72,7 +73,7 @@ export function Header() {
       </div>
 
       {open ? (
-        <div className="mx-auto mt-2 max-w-6xl rounded-[1.8rem] border border-line bg-elev px-5 py-6 shadow-lg lg:hidden">
+        <div className="mx-auto mt-2 max-w-6xl rounded-[1.8rem] border border-line bg-elev px-5 py-6 shadow-lg xl:hidden">
           <nav className="flex flex-col gap-3">
             {nav.map((item) => (
               <a

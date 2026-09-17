@@ -173,7 +173,7 @@ export const experience = [
 export const skillGroups = [
   {
     label: "Languages",
-    items: ["Dart", "JavaScript", "HTML", "CSS", "SQL"],
+    items: ["Dart", "JavaScript", "HTML", "CSS", "SQL", "React.js", "Node.js"],
   },
   {
     label: "Mobile",

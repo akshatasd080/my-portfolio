@@ -76,7 +76,11 @@ body {
 }
 
 .section-pad {
-  scroll-margin-top: 1.5rem;
+  scroll-margin-top: 5.5rem;
+}
+
+#top {
+  scroll-margin-top: 0;
 }
 
 .nav-pill {

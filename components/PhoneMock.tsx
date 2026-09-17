@@ -16,12 +16,14 @@ export function PhoneMock({
   alt = "",
   className = "",
   size = "md",
+  priority = false,
 }: {
   theme: Theme;
   image?: string;
   alt?: string;
   className?: string;
   size?: "sm" | "md" | "lg";
+  priority?: boolean;
 }) {
   const p = palettes[theme];
   const width = size === "lg" ? "w-[210px]" : size === "sm" ? "w-[150px]" : "w-[168px]";
@@ -37,6 +39,7 @@ export function PhoneMock({
             height={844}
             className="block h-auto w-full"
             sizes="210px"
+            priority={priority}
           />
         </div>
       ) : (
@@ -74,13 +77,14 @@ export function DeviceStack() {
         <span className="block">Better</span>
         <span className="block">Together</span>
       </p>
-      <div className="relative z-10 flex items-end justify-center gap-[-40px] pt-6">
+      <div className="relative z-10 flex items-end justify-center -space-x-10 pt-6">
         <PhoneMock
           theme="crm"
           size="lg"
           image="/screens/solar-crm-map.png"
           alt="Solar CRM Green Energy map"
-          className="relative z-10 -mr-10 rotate-[8deg]"
+          className="relative z-10 rotate-[8deg]"
+          priority
         />
         <PhoneMock
           theme="solar"
@@ -88,6 +92,7 @@ export function DeviceStack() {
           image="/screens/imt360-billbook.png"
           alt="IMT Solar 360 Billbook"
           className="relative z-20 mb-4 rotate-[12deg]"
+          priority
         />
       </div>
     </div>
