@@ -85,7 +85,7 @@ export function Projects() {
             <SectionTitle>Products in production.</SectionTitle>
           </div>
           <p className="max-w-sm text-sm leading-6 text-muted">
-            Enterprise mobile systems for solar operations, people management, and field teams.
+            Solar CRM and HRMS products with Flutter, REST APIs, PostgreSQL analytics, and Play Store releases.
           </p>
         </div>
 

@@ -8,7 +8,7 @@ export function About() {
       <div className="mx-auto grid max-w-6xl items-start gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[0.42fr_1fr]">
         <div>
           <SectionKicker>01 — About</SectionKicker>
-          <SectionTitle>A builder of operational software.</SectionTitle>
+          <SectionTitle>Data, dashboards, and production apps.</SectionTitle>
           <div className="relative mt-8 overflow-hidden rounded-[2rem] border border-line bg-elev shadow-[0_18px_40px_var(--shadow)]">
             <Image
               src={profile.photo}

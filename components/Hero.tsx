@@ -35,9 +35,9 @@ export function Hero() {
             </h1>
             <span className="mt-5 block h-[3px] w-24 rounded-full bg-accent" />
             <p className="mt-6 max-w-lg text-[17px] leading-8 text-muted">
-              {profile.role} based in {profile.location}. I build production
-              mobile systems for CRM, HR, and field operations — then ship them
-              to the Play Store.
+              {profile.role} based in {profile.location}. I analyze business
+              data, build interactive dashboards, and ship production Flutter
+              apps for CRM, HRMS, and field operations to the Play Store.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a

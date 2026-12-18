@@ -15,7 +15,7 @@ export function Contact() {
         <SectionKicker>05 — Contact</SectionKicker>
         <SectionTitle>Let’s build the next release.</SectionTitle>
         <p className="mt-5 max-w-xl text-muted">
-          Available for full-time Flutter and mobile engineering roles. Reach out directly by email, phone, or LinkedIn.
+          Available for full-time Data Analyst and Flutter / mobile engineering roles. Reach out directly by email, phone, or LinkedIn.
         </p>
         <dl className="mt-10 grid gap-4 sm:grid-cols-2">
           {details.map((item) => (

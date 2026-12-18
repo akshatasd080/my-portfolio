@@ -30,14 +30,14 @@ const script = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Akshat Saxena — Flutter Developer",
+  title: "Akshat Saxena — Data Analyst / Flutter Developer",
   description:
-    "Portfolio of Akshat Saxena, a Flutter developer in Ghaziabad building production CRM, HRMS, and mobile applications.",
+    "Portfolio of Akshat Saxena, a Data Analyst and Flutter Developer in Ghaziabad building dashboards, CRM, HRMS, and production mobile apps.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "Akshat Saxena — Flutter Developer",
+    title: "Akshat Saxena — Data Analyst / Flutter Developer",
     description:
-      "Production Flutter apps, enterprise workflows, and Play Store releases.",
+      "Data analysis, Power BI & Chart.js dashboards, Flutter apps, and Play Store releases.",
     type: "website",
   },
 };

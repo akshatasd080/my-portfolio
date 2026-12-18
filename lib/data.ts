@@ -2,7 +2,7 @@ export const profile = {
   name: "Akshat Saxena",
   firstName: "Akshat",
   lastName: "Saxena",
-  role: "Flutter Developer",
+  role: "Data Analyst / Flutter Developer",
   location: "Ghaziabad, Uttar Pradesh",
   availability: "Open to full-time roles",
   email: "akshatasd080@gmail.com",
@@ -12,21 +12,21 @@ export const profile = {
   resume: "/Akshat_cv.pdf",
   photo: "/akshat.jpg",
   summary:
-    "Flutter Developer with 1+ year of professional experience building scalable cross-platform mobile applications. I design enterprise CRM and HRMS systems, implement role-based access, integrate REST APIs, and ship production apps to the Google Play Store.",
+    "Data Analyst / Flutter Developer with 1+ year of professional experience in data analysis, visualization, and cross-platform mobile application development. Skilled in SQL, PostgreSQL, MongoDB, Power BI, and Chart.js for data analysis, reporting, and dashboard development. Experienced in building production-ready mobile applications using Flutter and Dart, with apps published on the Google Play Store. Proficient in REST API integration, Provider state management, responsive UI development, and Role-Based Access Control (RBAC). Additionally familiar with JavaScript, React.js, Node.js, and enterprise CRM/HRMS solutions.",
 };
 
 export const stats = [
-  { value: "5+", label: "Shipped products" },
+  { value: "2+", label: "Play Store apps" },
   { value: "1+", label: "Years building" },
-  { value: "2", label: "Play Store apps" },
-  { value: "20+", label: "Tools & skills" },
+  { value: "2", label: "Companies" },
+  { value: "15+", label: "Tools & skills" },
 ];
 
 export const highlights = [
   { title: "Flutter", subtitle: "Mobile Development" },
-  { title: "Clean Code", subtitle: "Scalable & Maintainable" },
-  { title: "Team Player", subtitle: "Collaborative Mindset" },
-  { title: "Problem Solver", subtitle: "Builds Real Solutions" },
+  { title: "Data Analytics", subtitle: "SQL · Power BI · Chart.js" },
+  { title: "Dashboards", subtitle: "Insights & Reporting" },
+  { title: "Play Store", subtitle: "Production Apps Shipped" },
 ];
 
 export const nav = [
@@ -39,20 +39,20 @@ export const nav = [
 
 export const capabilities = [
   {
+    title: "Data analysis & reporting",
+    body: "SQL and PostgreSQL analysis to track KPIs, generate insights, and support data-driven decisions across business operations.",
+  },
+  {
+    title: "Interactive dashboards",
+    body: "Power BI and Chart.js visualizations for leads, project progress, operational performance, and live business analytics.",
+  },
+  {
     title: "Cross-platform mobile",
-    body: "Production Flutter apps with Material Design, responsive layouts, and consistent UX across Android devices.",
+    body: "Production Flutter apps with Material Design, responsive UI, Provider state management, and Google Play Store releases.",
   },
   {
-    title: "Enterprise workflows",
-    body: "CRM and HRMS systems covering sales, verification, installation, attendance, and administration.",
-  },
-  {
-    title: "Secure access control",
-    body: "Role-based permissions for managers, field teams, and admins so the right people see the right data.",
-  },
-  {
-    title: "API-driven products",
-    body: "REST integration for auth, leads, billing, tracking, and live project status — with clean, maintainable Dart.",
+    title: "API-driven enterprise apps",
+    body: "REST integration for auth, lead management, workflows, installation monitoring, and real-time project status — with RBAC.",
   },
 ];
 
@@ -60,7 +60,7 @@ export const projects = [
   {
     index: "01",
     title: "IMT Solar 360",
-    subtitle: "Solar business operating system",
+    subtitle: "Solar CRM · billing & operations",
     tags: ["Flutter", "Dart", "REST API", "PostgreSQL"],
     live: true,
     theme: "solar" as const,
@@ -69,9 +69,9 @@ export const projects = [
       { src: "/screens/imt360-sales.png", alt: "IMT Solar 360 sales and billing" },
     ],
     points: [
-      "Mobile CRM for customers, quotations, orders, billing, and payments.",
-      "Green Energy and Bill Book modules to run solar operations in one place.",
-      "Shipped to Google Play Store for production use.",
+      "Mobile CRM for managing solar customers, quotations, orders, billing, and payments; integrated Green Energy and Bill Book modules with backend APIs.",
+      "Worked with business data using PostgreSQL to analyze sales, customer records, billing, and payment information; supported data reporting and business performance tracking.",
+      "Successfully published on the Google Play Store for production use.",
     ],
   },
   {
@@ -93,9 +93,25 @@ export const projects = [
   },
   {
     index: "03",
-    title: "HRMS Platform",
-    subtitle: "People operations, rebuilt",
-    tags: ["Flutter", "REST API", "Workflows"],
+    title: "Family Tree",
+    subtitle: "Our family · our roots · forever",
+    tags: ["Flutter", "Dart", "REST API", "Responsive UI"],
+    live: true,
+    theme: "family" as const,
+    screens: [
+      { src: "/screens/family-tree.png", alt: "Family Tree diagram view" },
+    ],
+    points: [
+      "Interactive family diagram with parent-child, spouse, and sibling relationships across Complete Tree and My Circle views.",
+      "Search by name or mobile, view-as perspective switching, and member profiles with quick-add links.",
+      "Production Flutter app built at Immortal Technovation and published on the Google Play Store.",
+    ],
+  },
+  {
+    index: "04",
+    title: "IMT HRMS",
+    subtitle: "People ops & workforce metrics",
+    tags: ["Flutter", "Dart", "REST API", "PostgreSQL"],
     live: false,
     theme: "hrms" as const,
     screens: [
@@ -103,13 +119,12 @@ export const projects = [
       { src: "/screens/hrms-menu.png", alt: "HRMS navigation menu" },
     ],
     points: [
-      "New modules and a cleaner interface on an existing HR management system.",
-      "API integration for employees, attendance, and operational workflows.",
-      "Production bug fixes and performance work used by internal teams.",
+      "Enhanced an existing HRMS by adding new modules, improving UI, and integrating REST APIs for employee management, attendance, and workflows.",
+      "Worked on employee and attendance data analysis to track workforce metrics, monitor records, and support operational reporting.",
     ],
   },
   {
-    index: "04",
+    index: "05",
     title: "Chitragupt Peeth",
     subtitle: "Temple services for devotees",
     tags: ["Flutter", "Auth", "Responsive UI"],
@@ -125,7 +140,7 @@ export const projects = [
     ],
   },
   {
-    index: "05",
+    index: "06",
     title: "Task Management",
     subtitle: "Multi-tenant work tracking",
     tags: ["Flutter", "RBAC", "REST API"],
@@ -145,15 +160,14 @@ export const projects = [
 export const experience = [
   {
     company: "Immortal Technovation",
-    role: "Flutter Developer",
+    role: "Flutter Developer / Data Analytics",
     period: "Nov 2025 — Present",
-    place: "Ghaziabad",
+    place: "Ghaziabad, Uttar Pradesh",
     bullets: [
-      "Shipped a production Solar CRM to the Google Play Store.",
-      "Built a department workflow covering Sales, Verification, Installation, and Administration.",
-      "Implemented RBAC and REST APIs for auth, leads, tracking, and live project status.",
-      "Improved HRMS with new screens, API work, features, and production fixes.",
-      "Collaborated with backend, QA, and business teams to ship stable releases.",
+      "Developed production-level apps including IMT Solar 360 (Solar CRM), Family Tree, HRMS, and ATHENAA (kiosk printing machine), published on the Google Play Store.",
+      "Integrated REST APIs for authentication, lead management, workflow tracking, installation monitoring, and real-time project status updates using Dart and JavaScript.",
+      "Analyzed business data with SQL and PostgreSQL to generate insights, track key performance metrics, and support data-driven decision-making.",
+      "Built interactive dashboards and data visualizations with Chart.js to monitor leads, project progress, and operational performance.",
     ],
   },
   {
@@ -162,10 +176,9 @@ export const experience = [
     period: "Jul 2025 — Nov 2025",
     place: "Vaishali, Ghaziabad",
     bullets: [
-      "Built responsive dashboards with HTML, CSS, JavaScript, and Chart.js.",
-      "Created interactive visualizations for live business analytics.",
-      "Improved chart performance and layout across screen sizes.",
-      "Worked with cross-functional teams from UI through deployment.",
+      "Developed responsive dashboard interfaces using HTML, CSS, JavaScript, and Chart.js for client-specific web applications.",
+      "Built interactive data visualization components to display real-time business analytics and reports.",
+      "Improved dashboard performance and user experience by optimizing chart rendering and responsive layouts.",
     ],
   },
 ];
@@ -173,23 +186,23 @@ export const experience = [
 export const skillGroups = [
   {
     label: "Languages",
-    items: ["Dart", "JavaScript", "HTML", "CSS", "SQL", "React.js", "Node.js"],
+    items: ["Dart", "JavaScript", "SQL"],
   },
   {
-    label: "Mobile",
-    items: ["Flutter", "Android", "Material Design", "Responsive UI"],
+    label: "Mobile & Web",
+    items: ["Flutter", "Android", "Material Design", "Responsive UI", "React.js", "HTML", "CSS"],
   },
   {
-    label: "Architecture",
-    items: ["Provider", "REST APIs", "JSON parsing", "RBAC"],
+    label: "Backend",
+    items: ["Node.js", "REST API Integration", "JSON Parsing"],
   },
   {
-    label: "Data",
-    items: ["PostgreSQL", "MySQL", "Power BI", "Chart.js"],
+    label: "Databases",
+    items: ["MongoDB", "PostgreSQL"],
   },
   {
-    label: "Tools",
-    items: ["Git", "GitHub", "Postman", "VS Code", "Figma"],
+    label: "Dev Tools",
+    items: ["Power BI", "Chart.js", "Git", "GitHub", "Postman", "VS Code", "Figma", "MS Office"],
   },
 ];
 
@@ -201,20 +214,11 @@ export const education = [
   },
 ];
 
-export const certifications = [
-  "Machine Learning with Python — Coursera",
-  "Data Science (AI / ML) Academy — IIT Kanpur",
-  "Data Analysis with Python — Coursera",
-  "Software Engineer Trainee — 4C PLUS",
-  "Full Stack Developer Trainee — Immortal Technovation",
-];
+export const certifications: string[] = [];
 
-export const awards = [
-  {
-    title: "Star of the Month",
-    org: "Immortal Technovation",
-    image: "/star-of-the-month.jpg",
-    detail:
-      "Recognized for exceptional dedication and outstanding performance in single-handedly completing the IMT Green Energy app.",
-  },
-];
+export const awards: {
+  title: string;
+  org: string;
+  image: string;
+  detail: string;
+}[] = [];

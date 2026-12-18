@@ -1,11 +1,12 @@
 import Image from "next/image";
 
-type Theme = "solar" | "crm" | "hrms" | "temple" | "tasks";
+type Theme = "solar" | "crm" | "hrms" | "family" | "temple" | "tasks";
 
 const palettes: Record<Theme, { screen: string; title: string }> = {
   solar: { screen: "#214f48", title: "IMT 360" },
   crm: { screen: "#1d3a4a", title: "Solar CRM" },
   hrms: { screen: "#2c241c", title: "HRMS" },
+  family: { screen: "#1f4d3a", title: "Family Tree" },
   temple: { screen: "#5a2e16", title: "Peeth" },
   tasks: { screen: "#243044", title: "Tasks" },
 };
